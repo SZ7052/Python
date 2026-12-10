@@ -1,4 +1,4 @@
-texto= "Holaaaa"
+texto= "Holaaaa lala"
 cont=0
 if "a" in texto:
     for i in range (0,len(texto)):
