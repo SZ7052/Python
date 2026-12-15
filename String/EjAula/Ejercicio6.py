@@ -14,6 +14,7 @@ if sinesp.find(" ") == -1:
 else:
     print("tiene espacio")
 
-print("*"*len(sinesp) + "2026")
+print("*"*len(sinesp[:6]) + "2026")
+print(sinesp.replace("Python","******"))
 
 
